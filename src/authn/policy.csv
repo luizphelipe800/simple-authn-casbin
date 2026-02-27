@@ -1,0 +1,17 @@
+p, admin, *, contract.contracts, *
+p, admin, *, contract.bookmarks, *
+p, admin, *, contract.parties, *
+p, viewer, *, contract.contracts, read
+p, viewer, *, contract.bookmarks, read
+p, viewer, *, contract.parties, read
+p, editor, *, contract.contracts, read
+p, editor, *, contract.bookmarks, read
+p, editor, *, contract.parties, read
+p, editor, *, contract.contracts, write
+p, editor, *, contract.bookmarks, write
+p, editor, *, contract.parties, write
+p, 1, xpto, contract.contracts, read
+p, 1, xpto, contract.contracts, write
+p, 1, xpto, document, create
+p, 1, xpto2, contract.contracts, read
+p, 1, xpto2, document, read
